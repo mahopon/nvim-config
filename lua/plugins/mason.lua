@@ -100,6 +100,10 @@ return {
                 [".*/roles/.*/defaults/.*%.ya?ml"] = "yaml.ansible",
                 [".*/roles/.*/vars/.*%.ya?ml"] = "yaml.ansible",
                 [".*/roles/.*/meta/.*%.ya?ml"] = "yaml.ansible",
+                [".*/tasks/.*%.ya?ml"] = "yaml.ansible",
+                [".*/handlers/.*%.ya?ml"] = "yaml.ansible",
+                [".*/defaults/.*%.ya?ml"] = "yaml.ansible",
+                [".*/vars/.*%.ya?ml"] = "yaml.ansible",
             },
         })
 
