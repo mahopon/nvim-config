@@ -16,4 +16,5 @@ vim.keymap.set('n', "<leader>r", ":NoNeckPain<CR>")
 -- vim.keymap.set('n', '<leader>e', '<CMD>Neotree toggle<CR>')
 
 vim.keymap.set("n", "<leader>n", vim.diagnostic.open_float)
+vim.keymap.set("n", "<M-BS>", "<cmd>Noice dismiss<CR>", { desc = "Dismiss notifications" })
 vim.keymap.set("i", "<C-s>", "<C-o>:w<CR>", { desc = "Save file" })
