@@ -15,7 +15,7 @@ return {
     keys = {
       { '<S-h>', '<cmd>BufferPrevious<cr>', desc = 'Prev buffer' },
       { '<S-l>', '<cmd>BufferNext<cr>', desc = 'Next buffer' },
-      { '<S-BS>', '<cmd>BufferCloseAllButCurrent<cr>', desc = 'Close all buffers' }
+      { '<S-Del>', '<cmd>BufferCloseAllButCurrent<cr>', desc = 'Close all buffers' }
     },
 
     opts = {
